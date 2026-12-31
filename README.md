@@ -1,9 +1,8 @@
 # cybersecurity-journey
 
-My journey into cybersecurity from zero: Linux, networking, SOC — writeups with my full reasoning.
+Completed cybersecurity coursework and labs: Linux and networking, with write-ups that show my reasoning.
 
-> 👤 **Yaroslav** — cybersecurity student, aiming for a **SOC Analyst / Blue Team** role.
-> Here I keep my hands-on work: notes, lab writeups and certificates — each explained with the thinking behind it.
+> 👤 **Yaroslav Hlushko**, cybersecurity student. My main practice is OSINT and due diligence: [osint-handbook](https://github.com/gravemyprade/osint-handbook). This repository holds my technical coursework.
 >
 > 🔗 Certifications & badges — [my Credly profile](https://www.credly.com/users/yaroslav-hlushko)
 
